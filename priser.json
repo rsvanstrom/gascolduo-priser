@@ -1,6 +1,9 @@
 {
   "product": "GascolDuo 20 tabletter",
-  "updated": "2026-12-05T16:11:56+01:00",
+  "updated": "2026-12-05T16:13:25+01:00",
+  "checked": 6,
+  "total": 7,
+  "complete": false,
   "lowest_price": 81.0,
   "shops": [
     {
@@ -10,7 +13,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-05T16:11:56+01:00",
+      "checked": "2026-12-05T16:13:25+01:00",
       "lowest": true
     },
     {
@@ -20,7 +23,17 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-05T16:11:56+01:00",
+      "checked": "2026-12-05T16:13:25+01:00",
+      "lowest": false
+    },
+    {
+      "name": "Meds",
+      "url": "https://www.meds.se/gascolduo-20-tabletter",
+      "price": 87.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-05T16:13:25+01:00",
       "lowest": false
     },
     {
@@ -30,7 +43,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-05T16:11:56+01:00",
+      "checked": "2026-12-05T16:13:25+01:00",
       "lowest": false
     },
     {
@@ -40,7 +53,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-05T16:11:56+01:00",
+      "checked": "2026-12-05T16:13:25+01:00",
       "lowest": false
     },
     {
@@ -50,7 +63,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-05T16:11:56+01:00",
+      "checked": "2026-12-05T16:13:25+01:00",
       "lowest": false
     },
     {
@@ -59,22 +72,8 @@
       "price": null,
       "currency": "SEK",
       "in_stock": null,
-      "status": "fel: HTTPError",
-      "checked": "2026-12-05T16:11:56+01:00",
-      "last_known_price": 79.0,
-      "last_known_date": "2026-12-05T15:48:57+01:00",
-      "lowest": false
-    },
-    {
-      "name": "Meds",
-      "url": "https://www.meds.se/gascolduo-20-tabletter",
-      "price": null,
-      "currency": "SEK",
-      "in_stock": null,
-      "status": "fel: HTTPError",
-      "checked": "2026-12-05T16:11:56+01:00",
-      "last_known_price": 87.0,
-      "last_known_date": "2026-12-05T15:48:57+01:00",
+      "status": "fel: HTTP 403",
+      "checked": "2026-12-05T16:13:25+01:00",
       "lowest": false
     }
   ]
