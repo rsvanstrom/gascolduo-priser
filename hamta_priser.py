@@ -140,6 +140,8 @@ def run(save=True):
                     entry["price"], entry["currency"], entry["in_stock"] = res
                 else:
                     entry["status"] = "pris hittades inte"
+        except urllib.error.HTTPError as e:
+            entry["status"] = f"fel: HTTP {e.code}"
         except Exception as e:
             entry["status"] = f"fel: {type(e).__name__}"
         # Om hämtningen misslyckas: visa inte gammalt pris som "just nu"
@@ -153,7 +155,10 @@ def run(save=True):
     lowest = min(s["price"] for s in valid) if valid else None
     for s in shops:
         s["lowest"] = lowest is not None and s["price"] == lowest and s in valid
+    # "Lägst pris just nu" får bara påstås när alla apotek har kunnat kontrolleras
     result = {"product": "GascolDuo 20 tabletter", "updated": now.isoformat(),
+              "checked": sum(1 for s in shops if s["price"] is not None), "total": len(shops),
+              "complete": all(s["price"] is not None for s in shops),
               "lowest_price": lowest, "shops": sorted(shops, key=lambda s: (s["price"] is None, s["price"] or 0, s["name"]))}
 
     for s in result["shops"]:
