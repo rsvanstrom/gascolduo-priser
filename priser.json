@@ -1,0 +1,77 @@
+{
+  "product": "GascolDuo 20 tabletter",
+  "updated": "2026-12-05T15:48:57+01:00",
+  "lowest_price": 79.0,
+  "shops": [
+    {
+      "name": "Apotea",
+      "url": "https://www.apotea.se/addeira-gascolduo-20-tabletter",
+      "price": 79.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-05T15:48:57+01:00",
+      "lowest": true
+    },
+    {
+      "name": "DOZ Apotek",
+      "url": "https://www.dozapotek.se/addeira-gascolduo-20-st-791140.html",
+      "price": 81.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-05T15:48:57+01:00",
+      "lowest": false
+    },
+    {
+      "name": "Apotek Hjärtat",
+      "url": "https://www.apotekhjartat.se/produkt/addeira-gascolduo-tablett-20-st/",
+      "price": 87.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-05T15:48:57+01:00",
+      "lowest": false
+    },
+    {
+      "name": "Meds",
+      "url": "https://www.meds.se/gascolduo-20-tabletter",
+      "price": 87.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-05T15:48:57+01:00",
+      "lowest": false
+    },
+    {
+      "name": "Apohem",
+      "url": "https://www.apohem.se/mage-tarm/gaser-i-magen/addeira-gascolduo-gasbesvar-20-tabletter",
+      "price": 89.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-05T15:48:57+01:00",
+      "lowest": false
+    },
+    {
+      "name": "Apoteket",
+      "url": "https://www.apoteket.se/produkt/gascolduo-kol-plus-simetikon-20-st-ask-1558295/",
+      "price": 89.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-05T15:48:57+01:00",
+      "lowest": false
+    },
+    {
+      "name": "Kronans Apotek",
+      "url": "https://www.kronansapotek.se/gascolduo/p/791140/",
+      "price": 89.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-05T15:48:57+01:00",
+      "lowest": false
+    }
+  ]
+}

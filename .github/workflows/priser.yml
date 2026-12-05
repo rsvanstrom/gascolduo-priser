@@ -1,0 +1,29 @@
+# Hämtar GascolDuo-priserna från apoteken en gång per dygn och sparar priser.json.
+# Gasbesvär.se läser filen direkt härifrån.
+name: Daglig prisuppdatering
+
+on:
+  schedule:
+    - cron: "15 5 * * *"   # 06:15 svensk vintertid (07:15 sommartid)
+  workflow_dispatch:        # kör manuellt via fliken Actions
+
+permissions:
+  contents: write
+
+jobs:
+  priser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Hämta dagens priser
+        run: python3 hamta_priser.py --ut priser.json
+      - name: Spara priser.json
+        run: |
+          git config user.name "prisbevakning"
+          git config user.email "prisbevakning@users.noreply.github.com"
+          git add priser.json
+          git diff --cached --quiet || git commit -m "Priser $(date +%F)"
+          git push
