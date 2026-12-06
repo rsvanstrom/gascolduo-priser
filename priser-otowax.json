@@ -1,0 +1,80 @@
+{
+  "product": "OtoWax örspray 45 ml",
+  "updated": "2026-12-06T11:04:54+01:00",
+  "checked": 6,
+  "total": 7,
+  "complete": false,
+  "lowest_price": 104.0,
+  "shops": [
+    {
+      "name": "Apohem",
+      "url": "https://www.apohem.se/ogon-oron/oron/vaxpropp/otowax-spray-mot-oronvax-45-ml",
+      "price": 104.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-06T11:04:54+01:00",
+      "lowest": true
+    },
+    {
+      "name": "Apotek Hjärtat",
+      "url": "https://www.apotekhjartat.se/produkt/addeira-otowax-spray-mot-oronvax-45-ml/",
+      "price": 105.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-06T11:04:54+01:00",
+      "lowest": false
+    },
+    {
+      "name": "DOZ Apotek",
+      "url": "https://dozapotek.se/addeira-otowax-spray-mot-oronvax-45-ml-796479",
+      "price": 105.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-06T11:04:54+01:00",
+      "lowest": false
+    },
+    {
+      "name": "Meds",
+      "url": "https://www.meds.se/addeira-otowax-spray-mot-oronvax-45-ml",
+      "price": 105.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-06T11:04:54+01:00",
+      "lowest": false
+    },
+    {
+      "name": "Apoteket",
+      "url": "https://www.apoteket.se/produkt/addeira-otowax-spray-45-ml-lada-1563766/",
+      "price": 109.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-06T11:04:54+01:00",
+      "lowest": false
+    },
+    {
+      "name": "Kronans Apotek",
+      "url": "https://www.kronansapotek.se/addeira-otowax-spray-mot-oronvax/p/796479/",
+      "price": 109.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-06T11:04:54+01:00",
+      "lowest": false
+    },
+    {
+      "name": "Apotea",
+      "url": "https://www.apotea.se/addeira-otowax-spray-mot-oronvax-45-ml-1",
+      "price": null,
+      "currency": "SEK",
+      "in_stock": null,
+      "status": "fel: HTTP 403",
+      "checked": "2026-12-06T11:04:54+01:00",
+      "lowest": false
+    }
+  ]
+}
