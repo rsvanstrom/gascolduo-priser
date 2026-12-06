@@ -27,7 +27,7 @@ def _arg(name, default):
 PRODUCT = _arg("--produkt", "gascolduo").lower()
 OUT = Path(_arg("--ut", str(ROOT / "site" / "data" / ("priser.json" if PRODUCT == "gascolduo" else f"priser-{PRODUCT}.json")))).resolve()
 
-USER_AGENT = "GasbesvarPrisbevakning/1.0 (+https://www.gasbesvär.se/kopa-gascolduo.html)"
+USER_AGENT = "GasbesvarPrisbevakning/1.0 (+https://www.gasbesvar.se/kopa-gascolduo.html)"
 BROWSER_UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
 
 # Apoteken som länkas från sajten. Lägg till/ta bort här.
