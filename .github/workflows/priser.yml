@@ -1,5 +1,5 @@
-# Hämtar priserna på GascolDuo och LaktasDuo från apoteken en gång per dygn.
-# Gasbesvär.se läser filen direkt härifrån.
+# Hämtar priserna från apoteken en gång per dygn och sparar en JSON-fil per produkt.
+# Gasbesvär.se läser priser.json och Öronvax.se läser priser-otowax.json direkt härifrån.
 name: Daglig prisuppdatering
 
 on:
@@ -18,16 +18,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Hämta dagens priser – GascolDuo
-        run: python3 hamta_priser.py --ut priser.json
-      - name: Hämta dagens priser – LaktasDuo
-        if: always()
-        run: python3 hamta_priser.py --produkt laktasduo --ut priser-laktasduo.json
+      - name: Hämta dagens priser
+        run: python3 hamta_priser.py --alla
       - name: Spara prisfilerna
         if: always()
         run: |
           git config user.name "prisbevakning"
           git config user.email "prisbevakning@users.noreply.github.com"
-          git add priser.json priser-laktasduo.json
+          git add priser*.json
           git diff --cached --quiet || git commit -m "Priser $(date +%F)"
           git push
