@@ -1,21 +1,11 @@
 {
   "product": "LaktasDuo 30 kapslar",
-  "updated": "2026-12-06T10:13:59+01:00",
-  "checked": 7,
+  "updated": "2026-12-06T10:15:05+01:00",
+  "checked": 6,
   "total": 7,
-  "complete": true,
-  "lowest_price": 109.0,
+  "complete": false,
+  "lowest_price": 111.0,
   "shops": [
-    {
-      "name": "Apotea",
-      "url": "https://www.apotea.se/addeira-laktasduo-30-kapslar",
-      "price": 109.0,
-      "currency": "SEK",
-      "in_stock": true,
-      "status": "ok",
-      "checked": "2026-12-06T10:13:59+01:00",
-      "lowest": true
-    },
     {
       "name": "DOZ Apotek",
       "url": "https://dozapotek.se/addeira-laktasduo-kapsel-30-st-786595.html",
@@ -23,8 +13,8 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-06T10:13:59+01:00",
-      "lowest": false
+      "checked": "2026-12-06T10:15:05+01:00",
+      "lowest": true
     },
     {
       "name": "Apotek Hjärtat",
@@ -33,7 +23,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-06T10:13:59+01:00",
+      "checked": "2026-12-06T10:15:05+01:00",
       "lowest": false
     },
     {
@@ -43,7 +33,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-06T10:13:59+01:00",
+      "checked": "2026-12-06T10:15:05+01:00",
       "lowest": false
     },
     {
@@ -53,7 +43,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-06T10:13:59+01:00",
+      "checked": "2026-12-06T10:15:05+01:00",
       "lowest": false
     },
     {
@@ -63,7 +53,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-06T10:13:59+01:00",
+      "checked": "2026-12-06T10:15:05+01:00",
       "lowest": false
     },
     {
@@ -73,7 +63,19 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-06T10:13:59+01:00",
+      "checked": "2026-12-06T10:15:05+01:00",
+      "lowest": false
+    },
+    {
+      "name": "Apotea",
+      "url": "https://www.apotea.se/addeira-laktasduo-30-kapslar",
+      "price": null,
+      "currency": "SEK",
+      "in_stock": null,
+      "status": "fel: HTTP 403",
+      "checked": "2026-12-06T10:15:05+01:00",
+      "last_known_price": 109.0,
+      "last_known_date": "2026-12-06T10:13:59+01:00",
       "lowest": false
     }
   ]
