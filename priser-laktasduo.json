@@ -1,0 +1,80 @@
+{
+  "product": "LaktasDuo 30 kapslar",
+  "updated": "2026-12-06T10:13:59+01:00",
+  "checked": 7,
+  "total": 7,
+  "complete": true,
+  "lowest_price": 109.0,
+  "shops": [
+    {
+      "name": "Apotea",
+      "url": "https://www.apotea.se/addeira-laktasduo-30-kapslar",
+      "price": 109.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-06T10:13:59+01:00",
+      "lowest": true
+    },
+    {
+      "name": "DOZ Apotek",
+      "url": "https://dozapotek.se/addeira-laktasduo-kapsel-30-st-786595.html",
+      "price": 111.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-06T10:13:59+01:00",
+      "lowest": false
+    },
+    {
+      "name": "Apotek Hjärtat",
+      "url": "https://www.apotekhjartat.se/produkt/addeira-laktasduo-kapsel-30-st/",
+      "price": 127.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-06T10:13:59+01:00",
+      "lowest": false
+    },
+    {
+      "name": "Meds",
+      "url": "https://www.meds.se/laktasduo-30-kapslar",
+      "price": 127.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-06T10:13:59+01:00",
+      "lowest": false
+    },
+    {
+      "name": "Apohem",
+      "url": "https://www.apohem.se/mage-tarm/laktos/addeira-laktasduo-2-i-1-laktasenzym-dimetikon-30-kapslar",
+      "price": 129.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-06T10:13:59+01:00",
+      "lowest": false
+    },
+    {
+      "name": "Apoteket",
+      "url": "https://www.apoteket.se/produkt/laktas-duo-30-st-ask-1460992/",
+      "price": 129.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-06T10:13:59+01:00",
+      "lowest": false
+    },
+    {
+      "name": "Kronans Apotek",
+      "url": "https://www.kronansapotek.se/LaktasDuo/p/786595/",
+      "price": 129.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-06T10:13:59+01:00",
+      "lowest": false
+    }
+  ]
+}

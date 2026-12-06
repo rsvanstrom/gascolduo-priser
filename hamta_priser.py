@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Prisbevakning för GascolDuo på svenska apotek.
+Prisbevakning för Addeiras produkter (GascolDuo, LaktasDuo) på svenska apotek.
 
 Hämtar dagens pris från apotekens produktsidor (strukturerad produktdata,
 schema.org/JSON-LD) och skriver resultatet till site/data/priser.json.
@@ -9,24 +9,30 @@ Sidan "Var kan jag köpa GascolDuo?" läser filen och lyfter fram lägst pris.
 
 Körs en gång per dygn (se README.md). Kräver bara Python 3.9+, inga extra paket.
 
-    python3 prisbevakning/hamta_priser.py            # uppdatera priser.json
-    python3 prisbevakning/hamta_priser.py --test     # skriv ut, spara inget
+    python3 hamta_priser.py --ut priser.json                                # GascolDuo
+    python3 hamta_priser.py --produkt laktasduo --ut priser-laktasduo.json  # LaktasDuo
+    python3 hamta_priser.py --produkt laktasduo --test                      # skriv ut, spara inget
 """
 import json, re, sys, time, datetime, urllib.request, urllib.error, urllib.robotparser, urllib.parse
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "site" / "data" / "priser.json"
-for _i, _a in enumerate(sys.argv):
-    if _a == "--ut" and _i + 1 < len(sys.argv):
-        OUT = Path(sys.argv[_i + 1]).resolve()
+def _arg(name, default):
+    for i, a in enumerate(sys.argv):
+        if a == name and i + 1 < len(sys.argv):
+            return sys.argv[i + 1]
+    return default
+
+PRODUCT = _arg("--produkt", "gascolduo").lower()
+OUT = Path(_arg("--ut", str(ROOT / "site" / "data" / ("priser.json" if PRODUCT == "gascolduo" else f"priser-{PRODUCT}.json")))).resolve()
 
 USER_AGENT = "GasbesvarPrisbevakning/1.0 (+https://www.gasbesvär.se/kopa-gascolduo.html)"
 BROWSER_UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
 
 # Apoteken som länkas från sajten. Lägg till/ta bort här.
-SHOPS = [
+PRODUCTS = {}
+PRODUCTS["gascolduo"] = ("GascolDuo 20 tabletter", [
     ("Apoteket",       "https://www.apoteket.se/produkt/gascolduo-kol-plus-simetikon-20-st-ask-1558295/"),
     ("Apotek Hjärtat", "https://www.apotekhjartat.se/produkt/addeira-gascolduo-tablett-20-st/"),
     ("Kronans Apotek", "https://www.kronansapotek.se/gascolduo/p/791140/"),
@@ -34,7 +40,19 @@ SHOPS = [
     ("Apohem",         "https://www.apohem.se/mage-tarm/gaser-i-magen/addeira-gascolduo-gasbesvar-20-tabletter"),
     ("Meds",           "https://www.meds.se/gascolduo-20-tabletter"),
     ("DOZ Apotek",     "https://www.dozapotek.se/addeira-gascolduo-20-st-791140.html"),
-]
+])
+PRODUCTS["laktasduo"] = ("LaktasDuo 30 kapslar", [
+    ("Apoteket",       "https://www.apoteket.se/produkt/laktas-duo-30-st-ask-1460992/"),
+    ("Apotek Hjärtat", "https://www.apotekhjartat.se/produkt/addeira-laktasduo-kapsel-30-st/"),
+    ("Kronans Apotek", "https://www.kronansapotek.se/LaktasDuo/p/786595/"),
+    ("Apotea",         "https://www.apotea.se/addeira-laktasduo-30-kapslar"),
+    ("Apohem",         "https://www.apohem.se/mage-tarm/laktos/addeira-laktasduo-2-i-1-laktasenzym-dimetikon-30-kapslar"),
+    ("Meds",           "https://www.meds.se/laktasduo-30-kapslar"),
+    ("DOZ Apotek",     "https://dozapotek.se/addeira-laktasduo-kapsel-30-st-786595.html"),
+])
+if PRODUCT not in PRODUCTS:
+    sys.exit(f"Okänd produkt: {PRODUCT}. Välj bland: {', '.join(PRODUCTS)}")
+PRODUCT_NAME, SHOPS = PRODUCTS[PRODUCT]
 
 # Rimlighetskontroll så att ett felläst pris aldrig blir "lägst pris"
 MIN_PRICE, MAX_PRICE = 20, 400
@@ -156,7 +174,7 @@ def run(save=True):
     for s in shops:
         s["lowest"] = lowest is not None and s["price"] == lowest and s in valid
     # "Lägst pris just nu" får bara påstås när alla apotek har kunnat kontrolleras
-    result = {"product": "GascolDuo 20 tabletter", "updated": now.isoformat(),
+    result = {"product": PRODUCT_NAME, "updated": now.isoformat(),
               "checked": sum(1 for s in shops if s["price"] is not None), "total": len(shops),
               "complete": all(s["price"] is not None for s in shops),
               "lowest_price": lowest, "shops": sorted(shops, key=lambda s: (s["price"] is None, s["price"] or 0, s["name"]))}
