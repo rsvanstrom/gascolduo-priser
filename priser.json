@@ -1,6 +1,6 @@
 {
   "product": "GascolDuo 20 tabletter",
-  "updated": "2026-12-06T15:23:33+01:00",
+  "updated": "2026-12-07T17:57:12+01:00",
   "checked": 6,
   "total": 7,
   "complete": false,
@@ -13,7 +13,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-06T15:23:33+01:00",
+      "checked": "2026-12-07T17:57:12+01:00",
       "lowest": true
     },
     {
@@ -23,7 +23,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-06T15:23:33+01:00",
+      "checked": "2026-12-07T17:57:12+01:00",
       "lowest": false
     },
     {
@@ -33,7 +33,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-06T15:23:33+01:00",
+      "checked": "2026-12-07T17:57:12+01:00",
       "lowest": false
     },
     {
@@ -43,7 +43,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-06T15:23:33+01:00",
+      "checked": "2026-12-07T17:57:12+01:00",
       "lowest": false
     },
     {
@@ -53,7 +53,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-06T15:23:33+01:00",
+      "checked": "2026-12-07T17:57:12+01:00",
       "lowest": false
     },
     {
@@ -63,7 +63,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-06T15:23:33+01:00",
+      "checked": "2026-12-07T17:57:12+01:00",
       "lowest": false
     },
     {
@@ -73,7 +73,7 @@
       "currency": "SEK",
       "in_stock": null,
       "status": "fel: HTTP 403",
-      "checked": "2026-12-06T15:23:33+01:00",
+      "checked": "2026-12-07T17:57:12+01:00",
       "lowest": false
     }
   ]
