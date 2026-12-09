@@ -1,7 +1,7 @@
 {
   "product": "GascolDuo 20 tabletter",
-  "updated": "2026-12-08T17:40:20+01:00",
-  "checked": 6,
+  "updated": "2026-12-09T19:56:02+01:00",
+  "checked": 5,
   "total": 7,
   "complete": false,
   "lowest_price": 81.0,
@@ -13,7 +13,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-08T17:40:20+01:00",
+      "checked": "2026-12-09T19:56:02+01:00",
       "lowest": true
     },
     {
@@ -23,17 +23,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-08T17:40:20+01:00",
-      "lowest": false
-    },
-    {
-      "name": "Meds",
-      "url": "https://www.meds.se/gascolduo-20-tabletter",
-      "price": 87.0,
-      "currency": "SEK",
-      "in_stock": true,
-      "status": "ok",
-      "checked": "2026-12-08T17:40:20+01:00",
+      "checked": "2026-12-09T19:56:02+01:00",
       "lowest": false
     },
     {
@@ -43,7 +33,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-08T17:40:20+01:00",
+      "checked": "2026-12-09T19:56:02+01:00",
       "lowest": false
     },
     {
@@ -53,7 +43,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-08T17:40:20+01:00",
+      "checked": "2026-12-09T19:56:02+01:00",
       "lowest": false
     },
     {
@@ -63,7 +53,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-08T17:40:20+01:00",
+      "checked": "2026-12-09T19:56:02+01:00",
       "lowest": false
     },
     {
@@ -73,7 +63,19 @@
       "currency": "SEK",
       "in_stock": null,
       "status": "fel: HTTP 403",
-      "checked": "2026-12-08T17:40:20+01:00",
+      "checked": "2026-12-09T19:56:02+01:00",
+      "lowest": false
+    },
+    {
+      "name": "Meds",
+      "url": "https://www.meds.se/gascolduo-20-tabletter",
+      "price": null,
+      "currency": "SEK",
+      "in_stock": null,
+      "status": "fel: HTTP 403",
+      "checked": "2026-12-09T19:56:02+01:00",
+      "last_known_price": 87.0,
+      "last_known_date": "2026-12-08T17:40:20+01:00",
       "lowest": false
     }
   ]
