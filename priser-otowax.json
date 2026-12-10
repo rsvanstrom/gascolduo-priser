@@ -1,7 +1,7 @@
 {
   "product": "OtoWax örspray 45 ml",
-  "updated": "2026-12-09T19:56:31+01:00",
-  "checked": 5,
+  "updated": "2026-12-10T21:52:02+01:00",
+  "checked": 6,
   "total": 7,
   "complete": false,
   "lowest_price": 105.0,
@@ -13,7 +13,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-09T19:56:31+01:00",
+      "checked": "2026-12-10T21:52:02+01:00",
       "lowest": true
     },
     {
@@ -23,7 +23,17 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-09T19:56:31+01:00",
+      "checked": "2026-12-10T21:52:02+01:00",
+      "lowest": true
+    },
+    {
+      "name": "Meds",
+      "url": "https://www.meds.se/addeira-otowax-spray-mot-oronvax-45-ml",
+      "price": 105.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-10T21:52:02+01:00",
       "lowest": true
     },
     {
@@ -33,7 +43,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-09T19:56:31+01:00",
+      "checked": "2026-12-10T21:52:02+01:00",
       "lowest": false
     },
     {
@@ -43,7 +53,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-09T19:56:31+01:00",
+      "checked": "2026-12-10T21:52:02+01:00",
       "lowest": false
     },
     {
@@ -53,7 +63,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-09T19:56:31+01:00",
+      "checked": "2026-12-10T21:52:02+01:00",
       "lowest": false
     },
     {
@@ -63,19 +73,7 @@
       "currency": "SEK",
       "in_stock": null,
       "status": "fel: HTTP 403",
-      "checked": "2026-12-09T19:56:31+01:00",
-      "lowest": false
-    },
-    {
-      "name": "Meds",
-      "url": "https://www.meds.se/addeira-otowax-spray-mot-oronvax-45-ml",
-      "price": null,
-      "currency": "SEK",
-      "in_stock": null,
-      "status": "fel: HTTP 403",
-      "checked": "2026-12-09T19:56:31+01:00",
-      "last_known_price": 105.0,
-      "last_known_date": "2026-12-08T17:40:50+01:00",
+      "checked": "2026-12-10T21:52:02+01:00",
       "lowest": false
     }
   ]
