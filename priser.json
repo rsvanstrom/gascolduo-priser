@@ -1,11 +1,21 @@
 {
   "product": "GascolDuo 20 tabletter",
-  "updated": "2026-12-17T12:39:17+01:00",
+  "updated": "2026-12-18T12:16:12+01:00",
   "checked": 6,
   "total": 7,
   "complete": false,
-  "lowest_price": 81.0,
+  "lowest_price": 78.0,
   "shops": [
+    {
+      "name": "Apohem",
+      "url": "https://www.apohem.se/mage-tarm/gaser-i-magen/addeira-gascolduo-gasbesvar-20-tabletter",
+      "price": 78.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-18T12:16:12+01:00",
+      "lowest": true
+    },
     {
       "name": "DOZ Apotek",
       "url": "https://www.dozapotek.se/addeira-gascolduo-20-st-791140.html",
@@ -13,8 +23,8 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-17T12:39:17+01:00",
-      "lowest": true
+      "checked": "2026-12-18T12:16:12+01:00",
+      "lowest": false
     },
     {
       "name": "Apotek Hjärtat",
@@ -23,7 +33,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-17T12:39:17+01:00",
+      "checked": "2026-12-18T12:16:12+01:00",
       "lowest": false
     },
     {
@@ -33,17 +43,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-17T12:39:17+01:00",
-      "lowest": false
-    },
-    {
-      "name": "Apohem",
-      "url": "https://www.apohem.se/mage-tarm/gaser-i-magen/addeira-gascolduo-gasbesvar-20-tabletter",
-      "price": 89.0,
-      "currency": "SEK",
-      "in_stock": true,
-      "status": "ok",
-      "checked": "2026-12-17T12:39:17+01:00",
+      "checked": "2026-12-18T12:16:12+01:00",
       "lowest": false
     },
     {
@@ -53,7 +53,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-17T12:39:17+01:00",
+      "checked": "2026-12-18T12:16:12+01:00",
       "lowest": false
     },
     {
@@ -63,7 +63,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-17T12:39:17+01:00",
+      "checked": "2026-12-18T12:16:12+01:00",
       "lowest": false
     },
     {
@@ -73,7 +73,7 @@
       "currency": "SEK",
       "in_stock": null,
       "status": "fel: HTTP 403",
-      "checked": "2026-12-17T12:39:17+01:00",
+      "checked": "2026-12-18T12:16:12+01:00",
       "lowest": false
     }
   ]
