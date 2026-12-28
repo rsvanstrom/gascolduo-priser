@@ -1,30 +1,20 @@
 {
   "product": "OtoWax örspray 45 ml",
-  "updated": "2026-12-27T12:46:29+01:00",
+  "updated": "2026-12-28T15:13:13+01:00",
   "checked": 6,
   "total": 7,
   "complete": false,
-  "lowest_price": 104.0,
+  "lowest_price": 84.0,
   "shops": [
-    {
-      "name": "Apohem",
-      "url": "https://www.apohem.se/ogon-oron/oron/vaxpropp/otowax-spray-mot-oronvax-45-ml",
-      "price": 104.0,
-      "currency": "SEK",
-      "in_stock": true,
-      "status": "ok",
-      "checked": "2026-12-27T12:46:29+01:00",
-      "lowest": true
-    },
     {
       "name": "Apotek Hjärtat",
       "url": "https://www.apotekhjartat.se/produkt/addeira-otowax-spray-mot-oronvax-45-ml/",
-      "price": 105.0,
+      "price": 84.0,
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-27T12:46:29+01:00",
-      "lowest": false
+      "checked": "2026-12-28T15:13:13+01:00",
+      "lowest": true
     },
     {
       "name": "DOZ Apotek",
@@ -33,7 +23,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-27T12:46:29+01:00",
+      "checked": "2026-12-28T15:13:13+01:00",
       "lowest": false
     },
     {
@@ -43,7 +33,17 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-27T12:46:29+01:00",
+      "checked": "2026-12-28T15:13:13+01:00",
+      "lowest": false
+    },
+    {
+      "name": "Apohem",
+      "url": "https://www.apohem.se/ogon-oron/oron/vaxpropp/otowax-spray-mot-oronvax-45-ml",
+      "price": 109.0,
+      "currency": "SEK",
+      "in_stock": true,
+      "status": "ok",
+      "checked": "2026-12-28T15:13:13+01:00",
       "lowest": false
     },
     {
@@ -53,7 +53,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-27T12:46:29+01:00",
+      "checked": "2026-12-28T15:13:13+01:00",
       "lowest": false
     },
     {
@@ -63,7 +63,7 @@
       "currency": "SEK",
       "in_stock": true,
       "status": "ok",
-      "checked": "2026-12-27T12:46:29+01:00",
+      "checked": "2026-12-28T15:13:13+01:00",
       "lowest": false
     },
     {
@@ -73,7 +73,7 @@
       "currency": "SEK",
       "in_stock": null,
       "status": "fel: HTTP 403",
-      "checked": "2026-12-27T12:46:29+01:00",
+      "checked": "2026-12-28T15:13:13+01:00",
       "lowest": false
     }
   ]
